@@ -1,0 +1,34 @@
+# web framwork
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Langchain $ ecosystem
+langchain
+langchain-community
+langchain-core
+langchain-groq
+
+# vectoreStore
+pinecone
+pinecone-client
+
+# embedding
+langchain-google-genai
+langchain_openai
+
+# pdf parsing 
+PyPDF
+pypdf
+# env variable
+python-dotenv
+
+# typing 
+pydantic
+requests
+tqdm
+
+# logging
+loguru
+
+
