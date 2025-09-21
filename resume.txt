@@ -1,0 +1,70 @@
+Parfait 👍 Tu veux donc que je recentre uniquement sur le **portage salarial**.
+Voici un **résumé clair de l’application chatbot RAG** adaptée à une société de portage salarial :
+
+---
+
+# 📌 Chatbot RAG pour le Portage Salarial – Résumé de l’App
+
+### 🎯 Objectif
+
+Un **assistant intelligent** qui accompagne les consultants/freelances portés et l’équipe interne en répondant à leurs questions **basées sur les vrais documents de l’entreprise** (contrats, conventions collectives, fiches de paie, notes de frais, procédures).
+
+---
+
+### 🛠️ Fonctionnalités principales
+
+1. **Assistant RH & Administratif**
+
+   * Répond aux questions :
+     *« Comment est calculé mon salaire net ? »*
+     *« Quels frais professionnels puis-je déclarer ? »*
+   * S’appuie sur les documents internes et la législation.
+
+2. **Onboarding simplifié**
+
+   * Guide les nouveaux portés :
+     *« Quelles pièces fournir pour démarrer ? »*
+     *« Comment signer mon contrat ? »*
+
+3. **Suivi financier**
+
+   * Explique la fiche de paie.
+   * Rappelle les dates de versement des salaires.
+   * Donne le statut d’une note de frais ou d’une facture.
+
+4. **Juridique & Conformité**
+
+   * Récupère les clauses de contrat, règles URSSAF, avantages sociaux.
+   * Fournit des réponses toujours sourcées dans les textes officiels.
+
+5. **Formation & Carrière**
+
+   * Informe sur les droits CPF.
+   * Oriente vers les parcours de formation disponibles.
+
+---
+
+### ⚙️ Architecture technique
+
+* **Sources de données** : contrats, conventions, guides internes, base de connaissances, modèles de documents.
+* **Vector DB** (ex. Pinecone, Weaviate, FAISS) pour retrouver les passages pertinents.
+* **LLM (GPT)** pour générer une réponse claire et personnalisée.
+* **Frontend** : chatbot intégré au site web, espace consultant, ou Teams/Slack.
+
+---
+
+### ✅ Bénéfices pour la société de portage
+
+* Gain de **temps** pour les équipes RH et comptables.
+* Meilleure **expérience consultant** (réponses rapides, 24/7).
+* Réduction du **nombre de mails et appels répétitifs**.
+* Plus de **transparence** et de confiance dans la relation avec les portés.
+
+---
+
+⚡ En résumé :
+C’est un **assistant virtuel spécialisé en portage salarial** qui simplifie la vie des consultants et allège la charge des équipes RH/administration.
+
+---
+
+Veux-tu que je te prépare aussi un **exemple de parcours utilisateur** (exemple concret : un consultant pose une question → le chatbot répond avec les documents) ?

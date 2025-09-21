@@ -17,6 +17,8 @@ router = APIRouter()
 
 @router.post("/ask/")
 async def ask_question(question:str = Form(...)):   #runs without blocking other requests
+  print("Asking question:", question)
+  
   try:
     logger.info("User query: %s", question)
     

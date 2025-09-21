@@ -13,7 +13,7 @@ load_dotenv()
 OPENAI_API_KEY =os.getenv("OPENAI_API_KEY")
 PINECONE_API_KEY=os.getenv("PINECONE_API_KEY")
 PINECONE_ENV="us-east-1"
-PINECONE_INDEX_NAME="Portageindex"
+PINECONE_INDEX_NAME="portageindex"
 
 os.environ["OPENAI_API_KEY"]=OPENAI_API_KEY
 
@@ -58,14 +58,13 @@ def load_vectorstore(uploaded_files):
 
         splitter = RecursiveCharacterTextSplitter(chunk_size=500, chunk_overlap=50)
         chunks = splitter.split_documents(documents)
-
         texts = [chunk.page_content for chunk in chunks]
         metadatas = [chunk.metadata for chunk in chunks]
         ids = [f"{Path(file_path).stem}-{i}" for i in range(len(chunks))]
 
         print(f"🔍 Embedding {len(texts)} chunks...")
         embeddings = embed_model.embed_documents(texts)
-        # print(f'dd {embeddings}')
+        print(f'dd {texts}')
 
         print("📤 Uploading to Pinecone...")
         with tqdm(total=len(embeddings), desc="Upserting to Pinecone") as progress:

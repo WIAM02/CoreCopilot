@@ -4,7 +4,7 @@ from Component.chatUI import render_chat
 from Component.history_download import render_history_download
 
 st.set_page_config(page_title="AI Portage Chatbot", layout = "wide")
-st.title("🩺 AI Portage Chatbot")
+st.title("📃 AI Portage Chatbot")
 
 render_uploader()
 render_chat()
